@@ -65,8 +65,7 @@ npm run dev
 
 ### Frontend
 
-1. Navigate to the `client` directory.
-2. Install dependencies:
+1. Install dependencies:
 
 ```bash
 npm install
