@@ -34,7 +34,7 @@ export default function RegistrationForm() {
     }
     await new Promise((resolve) => setTimeout(resolve, 2000));
     try {
-      const res = await fetch('http://localhost:5000/api/enquiry', {
+      const res = await fetch('/api/enquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
