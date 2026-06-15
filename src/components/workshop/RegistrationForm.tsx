@@ -75,7 +75,7 @@ export default function RegistrationForm() {
             Register Now
           </h2>
           <p className="text-gray-600 max-w-xl mx-auto text-base">
-            Secure your child's spot in this exciting summer workshop!
+            Secure your child&apos;s spot in this exciting summer workshop!
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export default function RegistrationForm() {
             <div className="mb-5">
               <label className="text-sm font-medium text-gray-700 mb-2 flex items-center gap-2">
                 <User className="w-4 h-4 text-gray-400" />
-                Child's Full Name
+                Child&apos;s Full Name
               </label>
               <input
                 type="text"
@@ -105,7 +105,7 @@ export default function RegistrationForm() {
             <div className="mb-5">
               <label className="text-sm font-medium text-gray-700 mb-2 flex items-center gap-2">
                 <Mail className="w-4 h-4 text-gray-400" />
-                Parent's Email
+               Parent&apos;s Number
               </label>
               <input
                 type="email"

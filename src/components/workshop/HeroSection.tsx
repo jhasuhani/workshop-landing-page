@@ -31,7 +31,7 @@ export default function HeroSection() {
 
         {/* Short Description */}
         <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10">
-          Ignite your child's curiosity with hands-on AI and robotics projects. 
+          Ignite your child&apos;s curiosity with hands-on AI and robotics projects. 
           A 4-week online adventure for young innovators.
         </p>
 
